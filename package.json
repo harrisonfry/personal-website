@@ -12,10 +12,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.11"
+    "astro": "^7.4.14"
   },
   "optionalDependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
